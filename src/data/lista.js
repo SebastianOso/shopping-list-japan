@@ -341,22 +341,6 @@ export const LISTA = [
     notas: ""
   },
   {
-    marca: "Lujo usado",
-    categoria: "bolsas y accesorios",
-    nombre: "LV, Dior… (opcional)",
-    fotos: [],
-    colores: ["Cartera, cinturón, tarjetero o bolsa chica"],
-    talla: "—",
-    precio: [["Accesorios usados", 20000, 80000]],
-    presupuesto: 50000,
-    pagado: null,
-    prioridad: "baja",
-    estado: "pendiente",
-    oficial: "",
-    usado: "Komehyo, Brand Off, Daikokuya, Ragtag, Kindal, 2nd Street",
-    notas: "Solo en cadenas que autentican. Pide ticket."
-  },
-  {
     marca: "Off-White",
     categoria: "playeras",
     nombre: "Playera Caravaggio · rayas atrás",
