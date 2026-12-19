@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Colores y tipografía de toda la página */
+@theme {
+  --color-bg: #f6f6f4;
+  --color-fg: #111111;
+  --color-mute: #8a8a8a;
+  --color-line: #e2e2de;
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+@layer base {
+  html, body { background: var(--color-bg); color: var(--color-fg); }
+  body {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    -webkit-font-smoothing: antialiased;
+  }
+  button { cursor: pointer; text-transform: inherit; letter-spacing: inherit; }
+}
