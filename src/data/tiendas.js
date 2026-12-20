@@ -1,8 +1,8 @@
 // 📍 TIENDAS: oficiales por marca y de segunda mano. mapa = búsqueda en Google Maps.
 export const TIENDAS = {
  oficiales: [
-  { japon: true, marca: "Shoes Like Pottery", tienda: "VA-VA Clothing & Variety", zonas: "Jingumae 5-45-6, atrás de Cat Street · est. Omotesando (línea Hanzomon directo desde Oshiage)", mapa: "https://www.google.com/maps/search/?api=1&query=VA-VA+CLOTHING+%26+VARIETY+Jingumae", foto: null },
-  { japon: true, marca: "Evisu", tienda: "Evisu Ginza (Ginza Six 5F)", zonas: "Ginza 6-10-1 · línea Asakusa directo desde Oshiage a Higashi-Ginza", mapa: "https://www.google.com/maps/search/?api=1&query=EVISU+GINZA+SIX", foto: null },
+  { japon: true, marca: "Shoes Like Pottery", tienda: "VA-VA Clothing & Variety", zonas: "Jingumae 5-45-6, atrás de Cat Street (Harajuku)", mapa: "https://www.google.com/maps/search/?api=1&query=VA-VA+CLOTHING+%26+VARIETY+Jingumae", foto: null },
+  { japon: true, marca: "Evisu", tienda: "Evisu Ginza (Ginza Six 5F)", zonas: "Ginza 6-10-1 (Tokio)", mapa: "https://www.google.com/maps/search/?api=1&query=EVISU+GINZA+SIX", foto: null },
   { japon: true, marca: "Evisu", tienda: "Evisu Omotesando", zonas: "Jingumae 4-21-8 · a unas cuadras de VA-VA", mapa: "https://www.google.com/maps/search/?api=1&query=EVISU+Omotesando+Jingumae+4-21-8", foto: null },
   { japon: true, marca: "Comme des Garçons", tienda: "Comme des Garçons / Dover Street Market", zonas: "Aoyama · Ginza (Tokio) · Osaka", mapa: "https://www.google.com/maps/search/?api=1&query=Comme+des+Garcons+Aoyama", foto: "img/tienda-cdg.jpg" },
   { japon: true, marca: "BAPE", tienda: "BAPE Store", zonas: "Harajuku · Shibuya (Tokio) · Shinsaibashi (Osaka)", mapa: "https://www.google.com/maps/search/?api=1&query=BAPE+STORE+Harajuku", foto: "img/tienda-bape.jpg" },
